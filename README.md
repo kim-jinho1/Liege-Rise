@@ -45,6 +45,12 @@
 
 새로 설계한 부분은 방향과 판단은 제가 정했고, 구현은 AI 코딩 에이전트(Claude Code)와 함께 했습니다.
 
+### 길찾기 부하 분산 — AI와 진행한 과정
+
+원인은 Claude Code와 함께 찾았고, 조치 코드는 대부분 Claude Code가 작성했습니다. 측정 방법은 Claude Code가 제안한 것을 제가 골랐고, 측정 결과를 의심해 도구의 결함을 찾은 것은 저입니다. 길찾기가 한 프레임에 쓰는 최대 시간은 7.3ms → 3.1ms(약 58%)로 줄었습니다(에디터, 민병 분대 12개 · 60기).
+
+![길찾기 부하 분산 과정 (AI / 나)](docs/ai-process/lnr_path.png)
+
 ## 의존성 (이 저장소에 포함되지 않음)
 
 Unity Behavior · Input System · URP · TextMesh Pro · DOTween · Odin Inspector · BroAudio · Reflex · GondrLib(수업 라이브러리)
