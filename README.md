@@ -13,7 +13,7 @@
 
 ## 먼저 볼 코드
 
-- **지휘관 공세선** — 선을 분대 명령으로 바꾸는 두뇌(`CommanderLineExecutor`)를 유닛과 분리했습니다. 적 AI도 선만 그어 주면 같은 두뇌로 움직입니다
+- **지휘관 공세선** — 선을 분대 명령으로 바꾸는 실행부(`CommanderLineExecutor`)를 유닛과 분리했습니다. 적 AI도 선만 그어 주면 같은 두뇌로 움직입니다
   - `Assets/Code/Military/Commanders/`
 - **선 긋기 입력** — 우클릭 드래그로 선을 긋고, Tab으로 미는 방향을 뒤집습니다
   - `Assets/Code/Players/BattleLineDrawer.cs`
